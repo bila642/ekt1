@@ -2,8 +2,8 @@
 
 # Membuat dictionary
 founder = {
-    "Nama": "fariz arafi",
-    "perusahaan": "pabrik kecap",
+    "Nama": "nabila rahmadanti",
+    "perusahaan": "buasana",
     "Media": "instagram",
 }
 

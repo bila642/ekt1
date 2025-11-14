@@ -27,7 +27,7 @@ while True:
 
     elif pilihan == "4":
         print("\nTerima kasih! Program selesai.")
-        break  # keluar dari looping
+        break  # keluar
 
     else:
         print("\nPilihan tidak valid, silakan coba lagi.\n")

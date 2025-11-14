@@ -1,4 +1,4 @@
-# Contoh Set di Python
+# set di python
 
 # Membuat set
 angka = {1, 2, 3, 4, 5}
